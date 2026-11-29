@@ -56,7 +56,7 @@ Em 360 px o menu de ferramentas vira uma fileira de botões que desliza para o l
 
 ## 5. Teclado (RNF06)
 
-Pendente — percorrer as 4 ferramentas só com Tab, Shift+Tab, Enter e Espaço.
+Percorridas as 4 ferramentas só com Tab, Shift+Tab, Enter e Espaço, sem mouse: todos os controles alcançáveis, foco sempre visível, ações acionadas pelo teclado (inclusive "Mostrar na entrada" no JSON e as flags do regex). ✅
 
 ## 6. Achados durante a validação
 
