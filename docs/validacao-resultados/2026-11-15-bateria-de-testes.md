@@ -7,7 +7,7 @@ Duas camadas:
 - **Automatizada** (`npm test`): lógica das ferramentas, sem interface. Reproduzível por qualquer pessoa.
 - **Na interface**: o portal real no navegador, acionado pelos mesmos controles que o usuário usa.
 
-Capturas da aba Network no site publicado, teste offline em Firefox e Safari iOS e instalação como PWA: ver [evidências de 29/11](2026-11-29-evidencias.md). Ainda falta o SUS.
+Capturas da aba Network no site publicado, teste offline em Firefox e Safari iOS e instalação como PWA: ver [evidências de 29/11](2026-11-29-evidencias.md). SUS: ver [avaliação de usabilidade de 29/11](2026-11-29-sus.md).
 
 ## 1. Testes automatizados — 22 de 22 passaram
 

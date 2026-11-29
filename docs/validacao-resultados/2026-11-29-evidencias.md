@@ -2,7 +2,7 @@
 
 Portal publicado: `https://lorenzofrozza.github.io/dev-portal/`.
 Versão: Service Worker `dev-v9` nas capturas de rede, offline e app instalado; `dev-v10` nas demais (a v10 só retirou um aviso do console quando offline, sem mudança visível).
-Complementa a [bateria de testes de 15/11](2026-11-15-bateria-de-testes.md), que cobriu a lógica e a interface em ambiente local.
+Complementa a [bateria de testes de 15/11](2026-11-15-bateria-de-testes.md), que cobriu a lógica e a interface em ambiente local. A avaliação de usabilidade (SUS) está em [2026-11-29-sus.md](2026-11-29-sus.md).
 
 As capturas de rede foram feitas em **janela anônima do Chrome**, em que as extensões ficam desativadas e não há nada guardado: equivale ao primeiro acesso de um usuário sem extensões (ver "Achados" abaixo).
 
