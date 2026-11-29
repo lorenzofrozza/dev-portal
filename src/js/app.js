@@ -91,7 +91,8 @@ async function registrarSW() {
     const badge = document.getElementById('offline-badge');
     badge.classList.remove('hidden');
     badge.classList.add('flex');
-    reg.update();
+    // Offline a checagem de versão nova falha — esperado; não é erro do portal.
+    reg.update().catch(() => {});
   } catch (e) {
     console.warn('[.DEV] Service Worker não registrado (file:// ?):', e.message);
   }

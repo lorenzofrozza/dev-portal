@@ -7,7 +7,7 @@
  *   e torna o comportamento offline determinístico e auditável.
  */
 
-const VERSION = 'dev-v9';
+const VERSION = 'dev-v10';
 
 const ASSETS = [
   './',
