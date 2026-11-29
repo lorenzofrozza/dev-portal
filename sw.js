@@ -7,7 +7,7 @@
  *   e torna o comportamento offline determinístico e auditável.
  */
 
-const VERSION = 'dev-v8';
+const VERSION = 'dev-v9';
 
 const ASSETS = [
   './',
@@ -45,6 +45,10 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
+  // Só o próprio portal passa pelo SW. Pedidos de outra origem (ex.: extensões
+  // do navegador que injetam fontes na página) seguem direto, sem o SW
+  // repassá-los — assim nenhuma requisição externa aparece como feita pelo sw.js.
+  if (new URL(request.url).origin !== self.location.origin) return;
 
   event.respondWith(
     caches.match(request, { ignoreSearch: true }).then((cached) => {
