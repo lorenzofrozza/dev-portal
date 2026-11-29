@@ -7,7 +7,7 @@ Duas camadas:
 - **Automatizada** (`npm test`): lógica das ferramentas, sem interface. Reproduzível por qualquer pessoa.
 - **Na interface**: o portal real no navegador, acionado pelos mesmos controles que o usuário usa.
 
-Ainda faltam, a cargo do autor: capturas da aba Network no site publicado, teste offline em Firefox, Chrome Android e Safari iOS, instalação como PWA e o SUS.
+Capturas da aba Network no site publicado, teste offline em Firefox e Safari iOS e instalação como PWA: ver [evidências de 29/11](2026-11-29-evidencias.md). Ainda falta o SUS.
 
 ## 1. Testes automatizados — 22 de 22 passaram
 
@@ -102,4 +102,4 @@ Ainda faltam, a cargo do autor: capturas da aba Network no site publicado, teste
 | Contraste | "Em breve" da barra lateral estava em ~2,5:1 (abaixo de AA); corrigido para a cor `muted` (~5,4:1) | ✅ |
 
 ## Pendências conhecidas (não bloqueiam)
-- Safari/iOS não testado neste ambiente.
+- ~~Safari/iOS não testado neste ambiente.~~ Testado em 29/11 ([evidências](2026-11-29-evidencias.md)).
