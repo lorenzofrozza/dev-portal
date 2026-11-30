@@ -94,4 +94,4 @@ Quer contribuir ou adaptar? Leia antes as [regras do projeto](docs/REGRAS.md): a
 
 Trabalho de conclusão (Projeto de Desenvolvimento de Software) do curso de Análise e Desenvolvimento de Sistemas da ULBRA Torres, 2026/2.
 
-**Autor:** Lorenzo Taborda Frozza · **Orientador:** Daniel Souza
+**Autor:** Lorenzo Taborda Frozza · **Orientador:** Daniel Ricardo de Souza
