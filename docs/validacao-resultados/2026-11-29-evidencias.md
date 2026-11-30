@@ -67,5 +67,5 @@ Os dois achados reforçam o protocolo de validação: a aba Network mostra tamb�
 
 ## 7. Limitações
 
-- **Chrome no Android não testado** (sem aparelho disponível). Usa o mesmo motor (Chromium) e a mesma API de Service Worker do Chrome para macOS, aprovado em todos os casos; o motor mais restritivo para PWAs, o WebKit do Safari no iPhone, foi testado.
+- **Chrome no Android não testado** (sem aparelho disponível). Apesar de compartilhar a base de renderização do Chrome para macOS, o Chrome no Android tem integração com o sistema, instalação e permissões próprias, então o resultado no computador não vale como validação no Android. Fica como limitação em aberto.
 - Capturas de 768 e 1280 px mostram o diff na visualização unificada; a lado a lado foi conferida na bateria de 15/11.
